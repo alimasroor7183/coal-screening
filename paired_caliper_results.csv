@@ -1,0 +1,5 @@
+minimum_pairs_per_well,comparison,eligible_wells,nonzero_wells,median_contrast_in,positive_wells,positive_rank_sum,exact_p,holm_adjusted_p,rank_biserial
+3,candidate_minus_roof,10,10,0.13314164,9,53.0,0.005859375,0.01171875,0.92727273
+3,candidate_minus_floor,10,10,0.20538807,8,50.0,0.01953125,0.01953125,0.81818182
+10,candidate_minus_roof,8,8,0.1252443,7,34.0,0.0234375,0.046875,0.88888889
+10,candidate_minus_floor,8,8,0.12455069,6,31.0,0.078125,0.078125,0.72222222

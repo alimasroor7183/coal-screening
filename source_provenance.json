@@ -1,0 +1,26 @@
+{
+  "source_wireline_logs": {
+    "provider": "Geoscience Australia",
+    "catalogue_id": "149208",
+    "url": "https://doi.org/10.26186/149208",
+    "manifest": "well_manifest.csv",
+    "raw_files_in_repository": false
+  },
+  "blamore_1_completion_report": {
+    "publisher": "Central Petroleum",
+    "year": 2009,
+    "locator": "PR2009-0152, Table 8",
+    "url": "https://geoscience.nt.gov.au/web/handle/1/82772",
+    "transcribed_intervals": 19
+  },
+  "blamore_1_published_appraisal": {
+    "citation": "Jones et al. (2011)",
+    "locator": "Appendix 2, p. 32",
+    "url": "https://www.asx.com.au/asxpdf/20110627/pdf/41zfdcm25zf8n2.pdf",
+    "transcribed_intervals": 41
+  },
+  "historical_notebook": {
+    "derived_from": "Paper 1.ipynb",
+    "inputs": "Original local research package. See REPRODUCTION.md for its layout."
+  }
+}
